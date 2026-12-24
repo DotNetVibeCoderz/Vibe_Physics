@@ -53,9 +53,10 @@ Setiap proyek hasil generate punya susunan yang sama: `Simulation.cs` (scene dan
 `dotnet run -- --selftest [--seconds N]` menjalankan scene tanpa jendela dan mencetak probe — Jack memakainya untuk
 memeriksa fisika. Semua template diverifikasi dengan `ChronoAppGen --verify-templates <dir>` (generate, build, self-test).
 
-Proyek mereferensikan paket `Chrono.Net` dan `Chrono.Net.Avalonia`. Selama belum ada di nuget.org, ChronoAppGen menulis
-`nuget.config` yang menunjuk folder paket lokal (terdeteksi otomatis dari build repositori di `artifacts/packages`, atau
-diatur di Settings → Projects & build).
+Proyek mereferensikan paket `Chrono.Net` dan `Chrono.Net.Avalonia` dari
+[nuget.org](https://www.nuget.org/packages/Chrono.Net). Untuk memakai build Anda sendiri, ChronoAppGen menulis
+`nuget.config` yang menunjuk folder paket lokal bila folder itu ada (terdeteksi otomatis dari build repositori di
+`artifacts/packages`, atau diatur di Settings → Projects & build).
 
 ## Tool Jack (kernel function)
 

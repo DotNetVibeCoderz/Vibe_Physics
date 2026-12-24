@@ -52,9 +52,10 @@ Every generated project has the same layout: `Simulation.cs` (the scene and its 
 `dotnet run -- --selftest [--seconds N]` steps the scene without a window and prints the probes — Jack uses it to check
 the physics. All templates are verified by `ChronoAppGen --verify-templates <dir>` (generate, build, self-test).
 
-Projects reference the `Chrono.Net` and `Chrono.Net.Avalonia` packages. Until they are on nuget.org, ChronoAppGen writes
-a `nuget.config` that points to a local package folder (auto-detected from a repository build in `artifacts/packages`,
-or set in Settings → Projects & build).
+Projects reference the `Chrono.Net` and `Chrono.Net.Avalonia` packages from
+[nuget.org](https://www.nuget.org/packages/Chrono.Net). To use your own build instead, ChronoAppGen writes a
+`nuget.config` that points to a local package folder when it finds one (auto-detected from a repository build in
+`artifacts/packages`, or set in Settings → Projects & build).
 
 ## Jack's tools (kernel functions)
 

@@ -37,6 +37,7 @@ Made by Gravicode Studios, led by Kang Fadhil · Dibuat oleh Gravicode Studios d
 ### Release
 - Moved to `DotNetVibeCoderz/Vibe_Physics` (folder `Chrono.Net/`), license MIT + `THIRD-PARTY-NOTICES.md` (Chrono BSD-3, Eigen MPL-2.0, three.js MIT, fonts OFL).
 - `.github/workflows/chrono-net.yml`: builds Chrono (cached), tests, packs; publishes with the `NUGET_API_KEY` secret when a GitHub Release is published for a `chrono-net-v<version>` tag, or on a manual run with `publish: true`.
+- **0.1.0 published to nuget.org** (2026-12-25, release `chrono-net-v0.1.0`): all 7 packages. Checked from nuget.org with an empty package cache: the three templates install and build, the console one runs, `chrono --help` works.
 
 ### ChronoAppGen (Chrono.Net App Generator)
 - New tool `tools/Chrono.Net.AppGen`: Avalonia IDE (explorer, tabbed AvaloniaEdit editor with TextMate highlighting, find/replace, go to line, Roslyn/XML/JSON formatting, line numbers toggle, logs Output/Build/Jack, status bar, menu + toolbar: New/Open/Close project, Build, Run/Stop, Deploy, Exit) and **Jack — The Code Bender** in a resizable, hideable chat panel (model picker, image attachments, Ctrl+Enter, stop, clear thread, markdown with copy/insert code blocks, tool-call work trace).
@@ -47,7 +48,6 @@ Made by Gravicode Studios, led by Kang Fadhil · Dibuat oleh Gravicode Studios d
 - Finding to investigate: NSC friction from motor-driven spinning cylinders barely transports boxes (roller conveyor) — the template now uses a friction-limited belt-drive force instead.
 
 ### Next
-1. First CI run (cold Chrono build ≈2 h on a hosted runner, cached afterwards); then publish a GitHub Release for tag `chrono-net-v0.1.0` to push the packages.
-2. Templates pin `Chrono.Net` 0.1.0 — bump them together with the package version.
-3. Investigate roller/cylinder friction transport in the shim (see above).
-4. Phase 2 items in PLAN.md.
+1. Next release: bump `Version` in `Directory.Build.props` and the `Chrono.Net*` versions pinned in the templates (0.1.0) together, then publish a GitHub Release for tag `chrono-net-v<version>`.
+2. Investigate roller/cylinder friction transport in the shim (see above).
+3. Phase 2 items in PLAN.md.

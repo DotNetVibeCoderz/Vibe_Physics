@@ -20,7 +20,7 @@ Status legend: ✅ done · 🟡 in progress · ⬜ planned
 | Apps | ChronoAppGen IDE + Jack (Semantic Kernel, 6 LLM providers, 23 verified templates) | ✅ |
 | Quality | xUnit v3 tests (analytic checks: free fall, pendulum period, spring frequency, cantilever deflection) | ✅ |
 | Docs | Bilingual README + docs (EN/ID), screenshots, icon | ✅ |
-| Release | NuGet packages (win-x64 native), GitHub Actions build/test/pack; publish via GitHub Release `chrono-net-v*` | 🟡 CI added, first publish pending |
+| Release | NuGet packages (win-x64 native), GitHub Actions build/test/pack; publish via GitHub Release `chrono-net-v*` | ✅ 0.1.0 on nuget.org |
 
 ## Phase 2 — Breadth (v0.2–0.4)
 
